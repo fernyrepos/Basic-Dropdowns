@@ -2,7 +2,7 @@
 <Patch>   
 
                 <Operation Class="PatchOperationAdd">
-                    <xpath>Defs/ThingDef[@Name="CryogenicTank"]</xpath>
+                    <xpath>Defs/ThingDef[@Name="sbz_CryogenicTank"]</xpath>
                     <value>
                         <designatorDropdown>Ferny_CryogenicTanks</designatorDropdown>
                     </value>

@@ -68,23 +68,32 @@
 
 
 
-                <Operation Class="PatchOperationAdd">
+                <Operation Class="PatchOperationConditional">
                     <xpath>Defs/ThingDef[defName="DA_SepulchralReliquary"]</xpath>
-                    <value>
-                        <designatorDropdown>Ferny_SepulchralReliquaries</designatorDropdown>
-                    </value>
+                    <match Class="PatchOperationAdd">
+                        <xpath>Defs/ThingDef[defName="DA_SepulchralReliquary"]</xpath>
+                        <value>
+                            <designatorDropdown>Ferny_SepulchralReliquaries</designatorDropdown>
+                        </value>
+                    </match>
                 </Operation>
-                <Operation Class="PatchOperationAdd">
+                <Operation Class="PatchOperationConditional">
                     <xpath>Defs/ThingDef[defName="DA_DarklightSepulchralReliquary"]</xpath>
-                    <value>
-                        <designatorDropdown>Ferny_SepulchralReliquaries</designatorDropdown>
-                    </value>
+                    <match Class="PatchOperationAdd">
+                        <xpath>Defs/ThingDef[defName="DA_DarklightSepulchralReliquary"]</xpath>
+                        <value>
+                            <designatorDropdown>Ferny_SepulchralReliquaries</designatorDropdown>
+                        </value>
+                    </match>
                 </Operation>
-                <Operation Class="PatchOperationAdd">
+                <Operation Class="PatchOperationConditional">
                     <xpath>Defs/ThingDef[defName="DA_BloodflameSepulchralReliquary"]</xpath>
-                    <value>
-                        <designatorDropdown>Ferny_SepulchralReliquaries</designatorDropdown>
-                    </value>
+                    <match Class="PatchOperationAdd">
+                        <xpath>Defs/ThingDef[defName="DA_BloodflameSepulchralReliquary"]</xpath>
+                        <value>
+                            <designatorDropdown>Ferny_SepulchralReliquaries</designatorDropdown>
+                        </value>
+                    </match>
                 </Operation>
 
 
